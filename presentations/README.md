@@ -9,6 +9,12 @@
   2. What data are you using, how did you collect it and what are its dimensions?
   3. What are your planned analyses and/or any initial findings.
 
+## Initial Presentation — November 20, 2026
+
+[View the initial presentation (PDF)](COMM1280_AI_Adoption_Presentation.pdf)
+
+This presentation introduces my research on AI use among smaller U.S. manufacturers, wholesalers and retailers. It covers the research questions, data sources, an initial industry comparison and planned analyses.
+
 ### Final Presentation
 
 * The presentation should have 5-8 slides that cover:
