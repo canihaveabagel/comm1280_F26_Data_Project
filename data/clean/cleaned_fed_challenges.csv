@@ -1,0 +1,9 @@
+Industry,Survey question,Response option,Percent,Question sample size,95% Confidence interval
+Manufacturing,AI-related challenges for those using AI,"Accuracy (e.g., bias or misinformation)",51,313,"(42.4%, 58.9%)"
+Manufacturing,AI-related challenges for those using AI,Adapting tools to meet business needs,45,313,"(37.2%, 53.2%)"
+Manufacturing,AI-related challenges for those using AI,Data security and privacy concerns,34,313,"(25.8%, 43.2%)"
+Manufacturing,AI-related challenges for those using AI,Experienced no challenges,31,313,"(23.6%, 38.6%)"
+Manufacturing,AI-related challenges for those using AI,Time to implement or train employees,27,313,"(19.4%, 36.0%)"
+Manufacturing,AI-related challenges for those using AI,Cost,24,313,"(16.4%, 34.4%)"
+Manufacturing,AI-related challenges for those using AI,Ethical/social concerns,15,313,"(07.5%, 26.1%)"
+Manufacturing,AI-related challenges for those using AI,Other challenge,0,313,--

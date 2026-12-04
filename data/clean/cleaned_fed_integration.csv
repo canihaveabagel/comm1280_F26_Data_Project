@@ -1,0 +1,4 @@
+Industry,Survey question,Response option,Percent,Question sample size,95% Confidence interval
+Manufacturing,"Level of AI adoption, at time of survey",Experimenting with AI,60,314,"(49.5%, 70.2%)"
+Manufacturing,"Level of AI adoption, at time of survey",Partially integrated,34,314,"(25.1%, 44.5%)"
+Manufacturing,"Level of AI adoption, at time of survey",Fully integrated,6,314,"(02.4%, 12.4%)"
