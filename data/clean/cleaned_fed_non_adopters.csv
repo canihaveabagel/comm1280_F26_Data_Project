@@ -1,0 +1,11 @@
+Industry,Survey question,Response option,Percent,Question sample size,95% Confidence interval
+Manufacturing,Reasons business does not plan to use AI,AI is not applicable to my business,46,245,"(38.1%, 54.6%)"
+Manufacturing,Reasons business does not plan to use AI,Finding the right tool(s) to meet business needs,29,245,"(20.3%, 39.1%)"
+Manufacturing,Reasons business does not plan to use AI,Prefer not to use,25,245,"(17.9%, 34.5%)"
+Manufacturing,Reasons business does not plan to use AI,Too difficult or confusing,20,245,"(13.0%, 29.9%)"
+Manufacturing,Reasons business does not plan to use AI,Data security and privacy concerns,20,245,"(13.8%, 27.9%)"
+Manufacturing,Reasons business does not plan to use AI,Lack of time,18,245,"(10.8%, 27.1%)"
+Manufacturing,Reasons business does not plan to use AI,Cost,18,245,"(10.8%, 28.0%)"
+Manufacturing,Reasons business does not plan to use AI,"Accuracy (e.g., bias or misinformation)",17,245,"(11.1%, 25.8%)"
+Manufacturing,Reasons business does not plan to use AI,Ethical/social concerns,14,245,"(08.0%, 22.4%)"
+Manufacturing,Reasons business does not plan to use AI,Other,11,245,"(04.8%, 22.3%)"

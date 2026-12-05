@@ -1,0 +1,16 @@
+Industry,Survey question,Response option,Percent,Question sample size,95% Confidence interval
+Manufacturing,"Changes due to AI, labor costs",Decreased,14,257,"(08.7%, 20.7%)"
+Manufacturing,"Changes due to AI, labor costs",No change,85,257,"(77.6%, 89.6%)"
+Manufacturing,"Changes due to AI, labor costs",Increased,2,257,"(00.9%, 03.4%)"
+Manufacturing,"Changes due to AI, outside services",Decreased,16,264,"(11.9%, 21.8%)"
+Manufacturing,"Changes due to AI, outside services",No change,77,264,"(69.3%, 83.0%)"
+Manufacturing,"Changes due to AI, outside services",Increased,7,264,"(03.8%, 12.2%)"
+Manufacturing,"Changes due to AI, productivity",Decreased,0,286,"(00.2%, 00.4%)"
+Manufacturing,"Changes due to AI, productivity",No change,38,286,"(26.4%, 50.7%)"
+Manufacturing,"Changes due to AI, productivity",Increased,62,286,"(49.1%, 73.3%)"
+Manufacturing,"Changes due to AI, quality of goods and/or services",Decreased,0,261,--
+Manufacturing,"Changes due to AI, quality of goods and/or services",No change,74,261,"(64.1%, 82.2%)"
+Manufacturing,"Changes due to AI, quality of goods and/or services",Increased,26,261,"(17.8%, 35.9%)"
+Manufacturing,"Changes due to AI, sales",Decreased,0,247,--
+Manufacturing,"Changes due to AI, sales",No change,77,247,"(68.0%, 84.4%)"
+Manufacturing,"Changes due to AI, sales",Increased,23,247,"(15.6%, 32.0%)"
