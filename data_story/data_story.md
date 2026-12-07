@@ -1,8 +1,17 @@
 # Beyond AI Adoption
-## Are AI Tools Meeting the Needs of Traditional Small Businesses?
+## AI Use, Workflow Integration and Implementation Challenges in Traditional U.S. Businesses
 
 *COMM 1280 — Final Data Project*
 
+
+### Creative Output
+
+[Download the 2026 Industry Insights Report (PDF)](Beyond_AI_Adoption_Industry_Insights_Report.pdf)
+
+The accompanying report presents the research findings,
+industry comparisons, strategic implications and a
+proposed AI implementation framework.
+    
 ### Introduction
 
 Artificial intelligence is often presented as a technology that can transform almost every business. However, much of the conversation around AI focuses on technology companies and knowledge-intensive industries. I wanted to understand what AI adoption looks like for businesses that make, distribute and sell physical goods.
@@ -151,12 +160,12 @@ These recommendations are hypotheses for further product research rather than so
 
 ### Conclusion
 
-This project began with a question about whether traditional small businesses have equal opportunities to benefit from AI.
-
+This project began by examining how reported AI use varies across industries and business sizes, and what separate survey evidence reveals about workflow integration, implementation challenges and reported business outcomes.
+                                                                                                                                                                                  
 The findings reveal a more complicated picture. Traditional industries report lower AI adoption than professional services across the selected employee-size groups. AI use is more common in marketing than in many operational functions, and most surveyed manufacturing and retail AI users remain in the experimentation stage.
 
-At the same time, many businesses report productivity improvements, demonstrating that AI can provide value even without full integration.
-
+At the same time, many businesses report productivity improvements. However, the available aggregate data cannot establish whether these improvements are associated with particular levels of AI integration or whether they translate into measurable financial returns.
+                                                                                                                                                                                  
 The central challenge may therefore extend beyond making AI accessible. It also involves understanding which applications are relevant, how technology fits existing workflows and how businesses can evaluate its value.
 
 For AI builders, the next question should not simply be how to increase adoption, but how to help businesses use technology in ways that address their actual needs.

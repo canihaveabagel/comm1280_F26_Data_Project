@@ -1,31 +1,84 @@
 # Data Analysis
 
-This project uses Python, pandas and matplotlib to analyze AI adoption and implementation among traditional U.S. businesses.
+This directory documents the analytical workflow for *Beyond AI Adoption: AI Use, Workflow Integration and Implementation Challenges in Traditional U.S. Businesses*.
 
-## Analysis Completed
+## Research Questions
 
-- Compared AI adoption across four industries and six employee-size groups.
-- Calculated percentage-point differences between industries and business sizes.
-- Calculated approximate 90% confidence intervals using Census standard errors.
-- Examined AI integration levels among manufacturing firms.
-- Identified challenges reported by manufacturing firms using AI.
-- Compared AI use across business functions in manufacturing, wholesale and retail.
+1. How does reported AI use vary across industries and employee-size groups?
+2. What do separate survey datasets reveal about AI use across business functions, workflow integration, implementation challenges and reported business outcomes?
+3. What implications do these findings have for AI product teams and forward deployed engineers?
 
-## Notebooks
+## Research Hypothesis
 
-The initial data cleaning and exploratory analysis notebook is located in `../data/clean/`.
+Within each selected industry, businesses with 100–249 employees will report higher AI adoption than businesses with 1–4 employees.
 
-A separate analysis notebook will organize the cleaned datasets, visualizations and interpretation of the results.
+## Analytical Notebooks
 
-## Limitations
+### 01 — Data Cleaning and Exploratory Analysis
 
-The datasets contain aggregated survey estimates rather than individual company records. The analysis identifies descriptive patterns and does not establish causal relationships.
+`01_data_cleaning_and_exploration.ipynb`
 
-The Census AI Supplement includes businesses across different employee sizes, while the Federal Reserve survey focuses on smaller employer firms.
+This notebook documents the data preparation and exploratory analysis process, including:
 
-## Next Steps
+- Importing source datasets using pandas.
+- Filtering relevant survey questions and observations.
+- Mapping industry and employee-size codes.
+- Converting percentage values into numeric values.
+- Checking missing values and duplicate observations.
+- Calculating approximate 90% confidence intervals.
+- Exploring industry differences, implementation challenges and reported outcomes.
+- Exporting cleaned datasets for further analysis.
 
-- Refine the visualizations and verify survey definitions.
-- Examine reasons for not adopting AI.
-- Explore reported business outcomes associated with AI use.
-- Develop practical implications for AI product and implementation teams.
+### 02 — Final Data Analysis
+
+`02_ai_adoption_analysis.ipynb`
+
+This notebook uses the cleaned datasets to develop the final research findings and supporting visualizations.
+
+The analysis includes:
+
+- AI adoption across industries and business sizes.
+- Industry comparisons with confidence intervals.
+- AI use across business functions.
+- AI integration levels.
+- Reasons for not planning to use AI.
+- Implementation challenges among AI users.
+- Self-reported business outcomes.
+- Supplementary comparisons across four survey periods.
+
+## Tools and Libraries
+
+- Python
+- pandas
+- matplotlib
+- pathlib
+
+## Execution Order
+
+1. Run `01_data_cleaning_and_exploration.ipynb` to prepare the cleaned datasets.
+2. Run `02_ai_adoption_analysis.ipynb` to generate the final analysis and supporting figures.
+
+The intended workflow uses the raw datasets in `data/raw/`, processed datasets in `data/clean/` and final visualizations in `data_story/figures/`.
+
+Both analytical notebooks were successfully executed from fresh kernels on December 7, 2026. The workflow generated 13 cleaned datasets, 11 exploratory figures and eight final visualizations. All implemented data validation checks passed.
+
+## Analysis Outputs
+
+The final analysis produces eight supporting visualizations:
+
+| Figure | Description |
+|---|---|
+| `01_adoption.png` | AI adoption by industry and business size |
+| `02_confidence_intervals.png` | Industry comparison with approximate 90% confidence intervals |
+| `03_business_functions.png` | AI use across business functions |
+| `04_integration.png` | AI integration levels |
+| `05_non_adoption.png` | Reasons for not planning to use AI |
+| `06_implementation_challenges.png` | Challenges reported by manufacturing AI users |
+| `07_business_outcomes.png` | Reported business outcomes |
+| `08_adoption_trends.png` | Supplementary four-period adoption comparison |
+
+These visualizations are incorporated into the final data story and Industry Insights Report.
+
+## Analytical Limitations
+
+The analysis uses aggregate survey estimates rather than individual
