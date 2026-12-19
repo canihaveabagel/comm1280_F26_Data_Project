@@ -81,6 +81,16 @@ Both analytical notebooks were successfully executed from fresh kernels on Decem
     
 ## AI Assistance Disclosure
 
-AI tools assisted with code development, troubleshooting, additional calculations, research interpretation, writing, source consistency checks and report design.
+AI tools were used throughout the research, analytical and report development process.
 
-The project is an independent undergraduate research project. No completed client implementation, empirical pilot results or institutional endorsement is claimed.
+### Models and Applications
+
+- OpenAI ChatGPT (6.2 Sol): Assisted with research question refinement, Python code development, debugging, statistical interpretation, data visualization and notebook documentation
+
+### Human Oversight and Verification
+
+AI-generated code and interpretations were reviewed against the original survey datasets and published source documentation. The analytical notebooks were executed in Jupyter Notebook, with validation checks for missing values, duplicate observations, percentage ranges and expected dataset dimensions.
+
+I retained responsibility for the research direction, selection of datasets, interpretation of findings and final conclusions.
+
+AI-generated suggestions were treated as analytical assistance rather than independent empirical evidence.
